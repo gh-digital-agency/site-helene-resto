@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chez Hélène Resto Event — Restaurant & Espace Événementiel à Angré, Abidjan</title>
+    <meta name="description" content="Découvrez Chez Hélène Resto Event à Angré Djorobite 2. Cuisine ivoirienne authentique, poisson braisé, poulet braisé, brochettes et soirées à thème." />
+    <meta property="og:title" content="Chez Hélène Resto Event — Abidjan" />
+    <meta property="og:description" content="Le goût authentique et l'ambiance événementielle à Angré. Ouvert 7j/7." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              terracotta: '#C85A32',
+              terracotta_dark: '#A64621',
+              sand: '#FDFBF7',
+              cream: '#FAF6EF',
+              darkbrown: '#2C1E1A',
+              ochre: '#D97706',
+              olive: '#656339',
+            },
+            fontFamily: {
+              playfair: ['"Playfair Display"', 'serif'],
+              inter: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  
+  <body class="bg-sand text-darkbrown font-inter antialiased selection:bg-terracotta selection:text-white">
+
+    <!-- 1. Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-sand/95 backdrop-blur-md border-b border-terracotta/10 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="flex flex-col group">
+          <span class="font-playfair text-2xl font-bold tracking-tight text-darkbrown group-hover:text-terracotta transition-colors">
+            Chez Hélène
+          </span>
+          <span class="text-xs uppercase tracking-widest text-olive font-medium -mt-1">
+            Resto Event
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-darkbrown/80">
+          <a href="#home" class="hover:text-terracotta transition-colors">Accueil</a>
+          <a href="#about" class="hover:text-terracotta transition-colors">À propos</a>
+          <a href="#menu" class="hover:text-terracotta transition-colors">Menu</a>
+          <a href="#events" class="hover:text-terracotta transition-colors">Événements</a>
+          <a href="#gallery" class="hover:text-terracotta transition-colors">Galerie</a>
+          <a href="#contact" class="hover:text-terracotta transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Action Button -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="#reservation" class="px-5 py-2.5 rounded-full bg-terracotta hover:bg-terracotta_dark text-white font-medium text-sm shadow-sm transition-all transform hover:-translate-y-0.5">
+            Réserver
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden p-2 rounded-lg text-darkbrown hover:bg-cream transition-colors focus:outline-none" aria-label="Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden bg-sand border-b border-terracotta/10 px-6 pt-4 pb-6 space-y-4 shadow-lg">
+        <a href="#home" class="block text-base font-medium text-darkbrown hover:text-terracotta transition-colors mobile-link">Accueil</a>
+        <a href="#about" class="block text-base font-medium text-darkbrown hover:text-terracotta transition-colors mobile-link">À propos</a>
+        <a href="#menu" class="block text-base font-medium text-darkbrown hover:text-terracotta transition-colors mobile-link">Menu</a>
+        <a href="#events" class="block text-base font-medium text-darkbrown hover:text-terracotta transition-colors mobile-link">Événements</a>
+        <a href="#gallery" class="block text-base font-medium text-darkbrown hover:text-terracotta transition-colors mobile-link">Galerie</a>
+        <a href="#contact" class="block text-base font-medium text-darkbrown hover:text-terracotta transition-colors mobile-link">Contact</a>
+        <div class="pt-2">
+          <a href="#reservation" class="block w-full text-center py-3 rounded-full bg-terracotta text-white font-medium text-sm shadow-sm mobile-link">
+            Réserver une table
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+
+      <!-- 2. Hero Section (Split Hero) -->
+      <section id="home" class="pt-32 pb-20 lg:pt-40 lg:pb-28 bg-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Column: Text & CTAs -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-terracotta/15 border border-terracotta/30 text-terracotta text-xs font-semibold tracking-wider uppercase">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-ochre"></i>
+                Maquis Chic & Espace Événementiel
+              </div>
+              
+              <h1 class="font-playfair text-4xl sm:text-5xl lg:text-6xl font-bold text-darkbrown tracking-tight leading-tight">
+                Le goût authentique et l'ambiance événementielle à Angré
+              </h1>
+              
+              <p class="font-inter text-base sm:text-lg text-darkbrown/80 font-light leading-relaxed">
+                Savourez nos spécialités de cuisine ivoirienne, notre poisson braisé d'exception, nos savoureuses brochettes et profitez de nos inoubliables soirées à thème à Abidjan.
+              </p>
+
+              <div class="flex flex-col sm:flex-row items-center gap-4 pt-2">
+                <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-full bg-terracotta hover:bg-terracotta_dark text-white font-medium text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                  <i data-lucide="utensils" class="w-5 h-5"></i>
+                  Voir le menu
+                </a>
+                <a href="https://wa.me/2250700002625" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-[#128C7E] hover:bg-[#0e6f64] text-white font-medium text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                  <i data-lucide="message-circle" class="w-5 h-5"></i>
+                  Réserver sur WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Image -->
+            <div class="lg:col-span-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-terracotta/20 aspect-[4/3] lg:aspect-[4/3] bg-cream">
+                <img src="restoevent/accueille.jpg" alt="Chez Hélène Resto Event Terrasse" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-darkbrown/40 via-transparent to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-sand/90 backdrop-blur-md border border-terracotta/20 flex items-center justify-between text-darkbrown">
+                  <div class="flex items-center gap-3">
+                    <div class="p-2.5 rounded-xl bg-terracotta text-white">
+                      <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm">Angré Djorobite 2</h4>
+                      <p class="text-xs text-darkbrown/70">Route du nouveau CHU, Abidjan</p>
+                    </div>
+                  </div>
+                  <span class="px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-full">Ouvert</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Quick Highlight Badges Below Split -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 pt-12 border-t border-terracotta/15 text-darkbrown/80 text-sm">
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-cream border border-terracotta/10 shadow-sm">
+              <div class="p-3 rounded-xl bg-terracotta/15 text-terracotta">
+                <i data-lucide="map-pin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-darkbrown text-sm">Localisation</h4>
+                <p class="text-darkbrown/70 text-xs">Angré Djorobite 2, Abidjan</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-cream border border-terracotta/10 shadow-sm">
+              <div class="p-3 rounded-xl bg-terracotta/15 text-terracotta">
+                <i data-lucide="clock" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-darkbrown text-sm">Horaires</h4>
+                <p class="text-darkbrown/70 text-xs">7j/7 de 11h30 à minuit</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-cream border border-terracotta/10 shadow-sm">
+              <div class="p-3 rounded-xl bg-terracotta/15 text-terracotta">
+                <i data-lucide="music" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold text-darkbrown text-sm">Ambiance</h4>
+                <p class="text-darkbrown/70 text-xs">Soirées Live & Thèmes</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. About Section -->
+      <section id="about" class="py-24 bg-cream relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Text Content -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 text-terracotta font-semibold text-xs tracking-widest uppercase">
+                <span>01 · Notre Maison</span>
+              </div>
+              <h2 class="font-playfair text-3xl sm:text-5xl font-bold text-darkbrown tracking-tight">
+                Une expérience chaleureuse et conviviale au cœur d'Angré
+              </h2>
+              <p class="text-darkbrown/80 font-light text-base sm:text-lg leading-relaxed">
+                Situé à Angré Djorobite 2 (sur la route du nouveau CHU), <strong>Chez Hélène Resto Event</strong> vous accueille dans un cadre à la fois calme, propre et résolument élégant. Véritable havre de paix inspiré des plus beaux maquis chics d'Abidjan, notre espace allie la générosité de la gastronomie ivoirienne et l'effervescence de soirées festives réussies.
+              </p>
+              <p class="text-darkbrown/70 font-light text-sm sm:text-base leading-relaxed">
+                Que ce soit pour un déjeuner d'affaires décontracté, un dîner romantique aux chandelles, un anniversaire mémorable ou une soirée musicale live, notre équipe attentionnée veille à ce que chaque instant devienne un souvenir précieux.
+              </p>
+
+              <div class="grid grid-cols-2 gap-6 pt-4">
+                <div class="p-4 rounded-xl bg-sand border border-terracotta/10 shadow-sm">
+                  <span class="font-playfair text-3xl font-bold text-terracotta block mb-1">7j / 7</span>
+                  <span class="text-xs text-darkbrown/70 font-medium">Ouvert tous les jours de 11h30 à minuit</span>
+                </div>
+                <div class="p-4 rounded-xl bg-sand border border-terracotta/10 shadow-sm">
+                  <span class="font-playfair text-3xl font-bold text-terracotta block mb-1">VIP & Live</span>
+                  <span class="text-xs text-darkbrown/70 font-medium">Soirées à thème et spectacles live réguliers</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Image Grid -->
+            <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+              <div class="space-y-4">
+                <div class="rounded-2xl overflow-hidden shadow-md aspect-[4/5] bg-darkbrown/10">
+                  <img src="restoevent/ambiance1.jpg" alt="Ambiance Chez Hélène" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+                </div>
+              </div>
+              <div class="space-y-4 pt-8">
+                <div class="rounded-2xl overflow-hidden shadow-md aspect-[4/5] bg-darkbrown/10">
+                  <img src="restoevent/cadre.jpg" alt="Cadre Chez Hélène" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Menu Section (Nos spécialités) -->
+      <section id="menu" class="py-24 bg-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-terracotta font-semibold text-xs tracking-widest uppercase block mb-3">02 · Carte & Saveurs</span>
+            <h2 class="font-playfair text-3xl sm:text-5xl font-bold text-darkbrown tracking-tight mb-4">
+              Nos Spécialités Culinaires
+            </h2>
+            <p class="text-darkbrown/70 font-light text-base">
+              Préparés avec amour et des ingrédients d'une fraîcheur irréprochable. Budget moyen constaté : <strong class="text-darkbrown font-semibold">5 000 – 15 000 FCFA</strong>.
+            </p>
+          </div>
+
+          <!-- Menu Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Item 1: Poisson Braisé -->
+            <div class="bg-cream rounded-2xl overflow-hidden border border-terracotta/15 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <img src="restoevent/poisson.jpg" alt="Poisson braisé" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <span class="absolute top-4 right-4 px-3 py-1 bg-terracotta text-white text-xs font-medium rounded-full shadow">Phare</span>
+                </div>
+                <div class="p-6">
+                  <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-playfair text-xl font-bold text-darkbrown">Poisson Braisé</h3>
+                    <span class="font-mono tabular-nums text-terracotta font-semibold text-lg">7 500 FCFA</span>
+                  </div>
+                  <p class="text-darkbrown/70 text-sm font-light leading-relaxed">
+                    Tilapia ou carpe fraîche braisée aux épices secrètes du chef, accompagnée de ses oignons flambés, tomates et piments frais.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6 pt-2">
+                <a href="#reservation" class="w-full py-2.5 rounded-xl bg-terracotta/10 hover:bg-terracotta text-terracotta hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                  Commander
+                </a>
+              </div>
+            </div>
+
+            <!-- Item 2: Poulet Braisé -->
+            <div class="bg-cream rounded-2xl overflow-hidden border border-terracotta/15 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <img src="restoevent/poulet.jpg" alt="Poulet braisé" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <span class="absolute top-4 right-4 px-3 py-1 bg-terracotta text-white text-xs font-medium rounded-full shadow">Populaire</span>
+                </div>
+                <div class="p-6">
+                  <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-playfair text-xl font-bold text-darkbrown">Poulet Braisé</h3>
+                    <span class="font-mono tabular-nums text-terracotta font-semibold text-lg">6 000 FCFA</span>
+                  </div>
+                  <p class="text-darkbrown/70 text-sm font-light leading-relaxed">
+                    Poulet fermier tendre et juteux, mariné aux herbes aromatiques puis braisé à point sur le charbon de bois. Très doux !
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6 pt-2">
+                <a href="#reservation" class="w-full py-2.5 rounded-xl bg-terracotta/10 hover:bg-terracotta text-terracotta hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                  Commander
+                </a>
+              </div>
+            </div>
+
+            <!-- Item 3: Brochettes -->
+            <div class="bg-cream rounded-2xl overflow-hidden border border-terracotta/15 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <img src="restoevent/brocette1.jpg" alt="Brochettes de Bœuf" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                </div>
+                <div class="p-6">
+                  <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-playfair text-xl font-bold text-darkbrown">Brochettes de Bœuf</h3>
+                    <span class="font-mono tabular-nums text-terracotta font-semibold text-lg">4 500 FCFA</span>
+                  </div>
+                  <p class="text-darkbrown/70 text-sm font-light leading-relaxed">
+                    Tendres morceaux de viande grillés à la perfection, relevés d'un assaisonnement subtil et d'oignons croquants.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6 pt-2">
+                <a href="#reservation" class="w-full py-2.5 rounded-xl bg-terracotta/10 hover:bg-terracotta text-terracotta hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                  Commander
+                </a>
+              </div>
+            </div>
+
+            <!-- Item 4: Alloco -->
+            <div class="bg-cream rounded-2xl overflow-hidden border border-terracotta/15 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <img src="restoevent/alloco.jpg" alt="Alloco Doré" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                </div>
+                <div class="p-6">
+                  <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-playfair text-xl font-bold text-darkbrown">Alloco Doré</h3>
+                    <span class="font-mono tabular-nums text-terracotta font-semibold text-lg">2 000 FCFA</span>
+                  </div>
+                  <p class="text-darkbrown/70 text-sm font-light leading-relaxed">
+                    Bananes plantains mûries à point, frites dans l'huile fraîche pour obtenir ce croustillant irrésistible et fondant.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6 pt-2">
+                <a href="#reservation" class="w-full py-2.5 rounded-xl bg-terracotta/10 hover:bg-terracotta text-terracotta hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                  Commander
+                </a>
+              </div>
+            </div>
+
+            <!-- Item 5: Attiéké -->
+            <div class="bg-cream rounded-2xl overflow-hidden border border-terracotta/15 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <img src="restoevent/attieke.jpg" alt="Attiéké Frais" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                </div>
+                <div class="p-6">
+                  <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-playfair text-xl font-bold text-darkbrown">Attiéké Frais</h3>
+                    <span class="font-mono tabular-nums text-terracotta font-semibold text-lg">1 500 FCFA</span>
+                  </div>
+                  <p class="text-darkbrown/70 text-sm font-light leading-relaxed">
+                    Semoule de manioc finement fermentée, vapeur et légère, l'accompagnement idéal pour vos grillades.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6 pt-2">
+                <a href="#reservation" class="w-full py-2.5 rounded-xl bg-terracotta/10 hover:bg-terracotta text-terracotta hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                  Commander
+                </a>
+              </div>
+            </div>
+
+            <!-- Item 6: Boissons & Cocktails -->
+            <div class="bg-cream rounded-2xl overflow-hidden border border-terracotta/15 shadow-sm hover:shadow-md transition-all group flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden relative">
+                  <img src="restoevent/boisson.jpg" alt="Boissons & Jus Locaux" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                </div>
+                <div class="p-6">
+                  <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-playfair text-xl font-bold text-darkbrown">Boissons & Jus Locaux</h3>
+                    <span class="font-mono tabular-nums text-terracotta font-semibold text-lg">Dès 1 000 FCFA</span>
+                  </div>
+                  <p class="text-darkbrown/70 text-sm font-light leading-relaxed">
+                    Bissap, gingembre frais, cocktails maison rafraîchissants et bières locales bien glacées.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6 pt-2">
+                <a href="#reservation" class="w-full py-2.5 rounded-xl bg-terracotta/10 hover:bg-terracotta text-terracotta hover:text-white text-xs font-semibold uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                  Commander
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Budget Note -->
+          <div class="mt-12 text-center">
+            <div class="inline-block px-6 py-3 rounded-full bg-cream border border-terracotta/20 text-darkbrown text-sm font-medium">
+              💡 Budget moyen constaté : <span class="text-terracotta font-bold">5 000 – 15 000 FCFA</span> par personne selon les choix.
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Events Section -->
+      <section id="events" class="py-24 bg-darkbrown text-sand relative overflow-hidden">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 text-ochre font-semibold text-xs tracking-widest uppercase">
+                <span>03 · Événements & Privatisation</span>
+              </div>
+              <h2 class="font-playfair text-3xl sm:text-5xl font-bold tracking-tight text-sand">
+                Vos soirées à thème, anniversaires & spectacles live
+              </h2>
+              <p class="text-sand/80 font-light text-base sm:text-lg leading-relaxed">
+                Chez Hélène Resto Event n'est pas seulement un restaurant d'exception : c'est aussi un espace vibrant dédié à la fête et au partage. Profitez chaque weekend de nos <strong>soirées à thème</strong>, de nos <strong>concerts live acoustiques</strong> et de nos ambiances musicales envoûtantes.
+              </p>
+              <p class="text-sand/70 font-light text-sm sm:text-base leading-relaxed">
+                Vous planifiez un anniversaire, un cocktail d'entreprise, une célébration de famille ou un événement privé ? Notre équipe vous accompagne de A à Z pour privatiser tout ou partie de notre espace avec un service sur mesure.
+              </p>
+              <div class="pt-4">
+                <a href="#reservation" class="px-8 py-4 rounded-full bg-terracotta hover:bg-terracotta_dark text-white font-medium text-sm shadow-lg transition-all inline-flex items-center gap-2">
+                  <i data-lucide="calendar" class="w-5 h-5"></i>
+                  Réserver pour un événement
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="p-6 rounded-2xl bg-sand/10 backdrop-blur-md border border-sand/15 space-y-3">
+                <div class="p-3 rounded-xl bg-terracotta/30 w-fit text-sand">
+                  <i data-lucide="mic" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-sand">Soirées Live</h3>
+                <p class="text-sand/70 text-sm font-light">
+                  Artistes en live, guitare acoustique et ambiance feutrée pour agrémenter vos dîners.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-2xl bg-sand/10 backdrop-blur-md border border-sand/15 space-y-3">
+                <div class="p-3 rounded-xl bg-terracotta/30 w-fit text-sand">
+                  <i data-lucide="cake" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-playfair text-xl font-bold text-sand">Anniversaires & Fêtes</h3>
+                <p class="text-sand/70 text-sm font-light">
+                  Un cadre idéal, des gâteaux personnalisés sur commande et une attention particulière pour vos invités.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. Gallery Section (Galerie) -->
+      <section id="gallery" class="py-24 bg-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-terracotta font-semibold text-xs tracking-widest uppercase block mb-3">04 · Galerie Photo</span>
+          <h2 class="font-playfair text-3xl sm:text-5xl font-bold text-darkbrown tracking-tight mb-4">
+              L'Ambiance en Images
+            </h2>
+            <p class="text-darkbrown/70 font-light text-base">
+              Plongez dans l'univers chaleureux de Chez Hélène Resto Event à Abidjan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="rounded-2xl overflow-hidden shadow-sm aspect-square bg-darkbrown/10 group">
+              <img src="restoevent/ambiance.jpg" alt="Terrasse Chez Hélène" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-sm aspect-square bg-darkbrown/10 group">
+              <img src="restoevent/poulet1.jpg" alt="Poulet braisé" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-sm aspect-square bg-darkbrown/10 group">
+              <img src="restoevent/poisson1.jpg" alt="Poisson braisé" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-sm aspect-square bg-darkbrown/10 group">
+              <img src="restoevent/ambiance1.jpg" alt="Ambiance nocturne" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Testimonials Section (Avis Clients) -->
+      <section class="py-24 bg-cream border-y border-terracotta/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-terracotta font-semibold text-xs tracking-widest uppercase block mb-3">05 · Témoignages</span>
+            <h2 class="font-playfair text-3xl sm:text-5xl font-bold text-darkbrown tracking-tight mb-4">
+              Ce que nos clients disent
+            </h2>
+            <p class="text-darkbrown/70 font-light text-base">
+              La satisfaction de nos convives est notre plus belle récompense.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Avis 1 -->
+            <div class="bg-sand p-8 rounded-2xl border border-terracotta/15 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-ochre mb-4">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-darkbrown/80 font-light text-base italic leading-relaxed mb-6">
+                  "Excellente découverte, un restaurant africain vraiment pas cher avec d'excellents plats. Le poulet braisé est très doux !"
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-terracotta/10">
+                <div class="w-10 h-10 rounded-full bg-terracotta/20 text-terracotta font-bold flex items-center justify-center text-sm font-playfair">
+                  AK
+                </div>
+                <div>
+                  <h4 class="font-semibold text-darkbrown text-sm">Awa K.</h4>
+                  <span class="text-xs text-darkbrown/60">Cliente fidèle</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Avis 2 -->
+            <div class="bg-sand p-8 rounded-2xl border border-terracotta/15 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-ochre mb-4">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-darkbrown/80 font-light text-base italic leading-relaxed mb-6">
+                  "Un beau cadre, calme et relaxant. Les brochettes sont superbes et l'ambiance est conviviale."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-terracotta/10">
+                <div class="w-10 h-10 rounded-full bg-terracotta/20 text-terracotta font-bold flex items-center justify-center text-sm font-playfair">
+                  JM
+                </div>
+                <div>
+                  <h4 class="font-semibold text-darkbrown text-sm">Jean-Marc D.</h4>
+                  <span class="text-xs text-darkbrown/60">Habitué d'Angré</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Avis 3 -->
+            <div class="bg-sand p-8 rounded-2xl border border-terracotta/15 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-ochre mb-4">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <p class="text-darkbrown/80 font-light text-base italic leading-relaxed mb-6">
+                  "Les soirées à thème sont une vraie réussite. Parfait pour un anniversaire entre amis."
+                </p>
+              </div>
+              <div class="flex items-center gap-3 pt-4 border-t border-terracotta/10">
+                <div class="w-10 h-10 rounded-full bg-terracotta/20 text-terracotta font-bold flex items-center justify-center text-sm font-playfair">
+                  FS
+                </div>
+                <div>
+                  <h4 class="font-semibold text-darkbrown text-sm">Fatou S.</h4>
+                  <span class="text-xs text-darkbrown/60">Organisatrice d'événements</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Reservation / Contact Section -->
+      <section id="reservation" class="py-24 bg-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            
+            <!-- Left Info Column -->
+            <div class="lg:col-span-5 space-y-8">
+              <div>
+                <span class="text-terracotta font-semibold text-xs tracking-widest uppercase block mb-3">06 · Contact & Réservation</span>
+                <h2 class="font-playfair text-3xl sm:text-5xl font-bold text-darkbrown tracking-tight mb-4">
+                  Réservez votre table ou votre événement
+                </h2>
+                <p class="text-darkbrown/70 font-light text-base leading-relaxed">
+                  Une question, une commande spéciale ou une réservation pour un groupe ? Contactez-nous directement ou rendez-nous visite.
+                </p>
+              </div>
+
+              <div class="space-y-6">
+                <!-- Hours -->
+                <div class="flex items-start gap-4">
+                  <div class="p-3 rounded-xl bg-terracotta/10 text-terracotta shrink-0">
+                    <i data-lucide="clock" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-darkbrown text-base mb-1">Horaires d'ouverture</h3>
+                    <p class="text-darkbrown/70 text-sm font-light">Ouvert 7j/7 de 11h30 à minuit</p>
+                  </div>
+                </div>
+
+                <!-- Address -->
+                <div class="flex items-start gap-4">
+                  <div class="p-3 rounded-xl bg-terracotta/10 text-terracotta shrink-0">
+                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-darkbrown text-base mb-1">Adresse</h3>
+                    <p class="text-darkbrown/70 text-sm font-light">Angré Djorobite 2, route du nouveau CHU, Cocody, Abidjan</p>
+                  </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="flex items-start gap-4">
+                  <div class="p-3 rounded-xl bg-terracotta/10 text-terracotta shrink-0">
+                    <i data-lucide="phone" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-darkbrown text-base mb-1">Téléphone</h3>
+                    <a href="tel:+2250700002625" class="text-terracotta hover:underline font-mono font-semibold text-base">+225 07 00 00 26 25</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Big WhatsApp Button -->
+              <div class="pt-2">
+                <a href="https://wa.me/2250700002625" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-full bg-[#128C7E] hover:bg-[#0e6f64] text-white font-medium text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-3">
+                  <i data-lucide="message-circle" class="w-6 h-6"></i>
+                  Réserver sur WhatsApp (+225 07 00 00 26 25)
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Interactive Form Column -->
+            <div id="contact" class="lg:col-span-7 bg-cream p-8 sm:p-10 rounded-3xl border border-terracotta/15 shadow-sm">
+              <h3 class="font-playfair text-2xl font-bold text-darkbrown mb-6">Formulaire de réservation rapide</h3>
+              
+              <form id="reservation-form" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-darkbrown/70 mb-2">Nom complet *</label>
+                    <input type="text" id="name" required placeholder="Ex: Kouassi Jean" class="w-full px-4 py-3 rounded-xl bg-sand border border-terracotta/20 text-darkbrown focus:outline-none focus:border-terracotta text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-darkbrown/70 mb-2">Téléphone / WhatsApp *</label>
+                    <input type="tel" id="phone" required placeholder="Ex: +225 01 02 03 04 05" class="w-full px-4 py-3 rounded-xl bg-sand border border-terracotta/20 text-darkbrown focus:outline-none focus:border-terracotta text-sm" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-darkbrown/70 mb-2">Date souhaitée *</label>
+                    <input type="date" id="date" required class="w-full px-4 py-3 rounded-xl bg-sand border border-terracotta/20 text-darkbrown focus:outline-none focus:border-terracotta text-sm" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-darkbrown/70 mb-2">Nombre de personnes *</label>
+                    <select id="guests" class="w-full px-4 py-3 rounded-xl bg-sand border border-terracotta/20 text-darkbrown focus:outline-none focus:border-terracotta text-sm">
+                      <option value="1 à 2 personnes">1 à 2 personnes</option>
+                      <option value="3 à 5 personnes">3 à 5 personnes</option>
+                      <option value="6 à 10 personnes">6 à 10 personnes</option>
+                      <option value="Plus de 10 personnes (Événement)">Plus de 10 personnes (Événement)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-darkbrown/70 mb-2">Message ou demandes particulières</label>
+                  <textarea id="message" rows="4" placeholder="Précisez s'il s'agit d'un anniversaire, d'une commande de poisson/poulet braisé, etc." class="w-full px-4 py-3 rounded-xl bg-sand border border-terracotta/20 text-darkbrown focus:outline-none focus:border-terracotta text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-terracotta hover:bg-terracotta_dark text-white font-medium text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Envoyer la demande de réservation
+                </button>
+              </form>
+
+              <!-- Success Notification Toast -->
+              <div id="toast" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium flex items-center gap-3">
+                <i data-lucide="check-circle" class="w-5 h-5 text-emerald-600 shrink-0"></i>
+                <span>Votre demande a été préparée ! Redirection en cours vers WhatsApp...</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="bg-darkbrown text-sand/80 py-12 border-t border-sand/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+        
+        <!-- Brand & Copyright -->
+        <div class="text-center sm:text-left">
+          <span class="font-playfair text-xl font-bold text-sand block">Chez Hélène Resto Event</span>
+          <span class="text-xs text-sand/60">Angré, Abidjan — © 2026. Tous droits réservés.</span>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-sand/10 hover:bg-terracotta text-sand transition-colors text-sm font-medium" aria-label="Instagram">
+            <i data-lucide="instagram" class="w-4 h-4 text-terracotta fill-terracotta/20"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-sand/10 hover:bg-terracotta text-sand transition-colors text-sm font-medium" aria-label="Facebook">
+            <i data-lucide="facebook" class="w-4 h-4 text-blue-400"></i>
+            <span>Facebook</span>
+          </a>
+          <a href="https://wa.me/2250700002625" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#128C7E] hover:bg-[#0e6f64] text-white transition-colors text-sm font-medium shadow-sm" aria-label="WhatsApp">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and WhatsApp Form Handling -->
+    <script>
+      // Initialize Lucide Icons
+      lucide.createIcons();
+
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // WhatsApp Form Submitter
+      const reservationForm = document.getElementById('reservation-form');
+      const toast = document.getElementById('toast');
+
+      reservationForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const phone = document.getElementById('phone').value;
+        const date = document.getElementById('date').value;
+        const guests = document.getElementById('guests').value;
+        const message = document.getElementById('message').value;
+
+        const whatsappText = encodeURIComponent(
+          `Bonjour Chez Hélène Resto Event,\n\nJe souhaite effectuer une réservation :\n- Nom : ${name}\n- Téléphone : ${phone}\n- Date : ${date}\n- Personnes : ${guests}\n- Message : ${message}`
+        );
+
+        toast.classList.remove('hidden');
+
+        setTimeout(() => {
+          window.open(`https://wa.me/2250700002625?text=${whatsappText}`, '_blank');
+        }, 1200);
+      });
+    </script>
+
+  </body>
+</html>
